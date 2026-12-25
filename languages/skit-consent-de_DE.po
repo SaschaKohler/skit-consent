@@ -1,0 +1,2189 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Skit Consent – Cookie Banner & Content Blocker 1.9.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/skit-consent\n"
+"Last-Translator: Sascha Kohler\n"
+"Language-Team: Deutsch\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-25T20:13:59+01:00\n"
+"PO-Revision-Date: 2026-12-25 20:00+0100\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: skit-consent\n"
+
+#. Plugin Name of the plugin
+#: skit-consent.php
+msgid "Skit Consent – Cookie Banner & Content Blocker"
+msgstr "Skit Consent — DSGVO-Consent-Banner & Content-Blocker"
+
+#. Plugin URI of the plugin
+#: skit-consent.php
+msgid "https://github.com/SaschaKohler/skit-consent"
+msgstr "https://github.com/SaschaKohler/skit-consent"
+
+#. Description of the plugin
+#: skit-consent.php
+msgid "GDPR consent plugin: cookie banner, Google Consent Mode v2, script and iframe blocker with placeholders, consent log. Works with any theme, accessible, no external services."
+msgstr "DSGVO-konformes Consent-Plugin: Cookie-Banner, Google Consent Mode v2, Script- und Iframe-Blocker mit Platzhaltern, Consent-Nachweis. Theme-agnostisch, barrierefrei, ohne externe Dienste."
+
+#. Author of the plugin
+#: skit-consent.php
+msgid "Sascha Kohler"
+msgstr "Sascha Kohler"
+
+#: includes/admin.php:21
+msgid "Setup"
+msgstr "Einrichtung"
+
+#: includes/admin.php:23
+msgid "First things first: link your legal pages and, if you like, enter tracking IDs."
+msgstr "Das Wichtigste zuerst: Rechtsseiten verlinken, Tracking-IDs eintragen (optional)."
+
+#: includes/admin.php:29
+msgid "Privacy policy URL"
+msgstr "Datenschutzerklärung URL"
+
+#: includes/admin.php:30
+msgid "Legal notice URL"
+msgstr "Impressum URL"
+
+#: includes/admin.php:31
+msgid "Google Tag Manager ID"
+msgstr "Google Tag Manager ID"
+
+#: includes/admin.php:32
+msgid "GA4 Measurement ID"
+msgstr "GA4 Measurement ID"
+
+#: includes/admin.php:41
+msgid "Banner appearance"
+msgstr "Aussehen des Banners"
+
+#: includes/admin.php:42
+msgid "Template, position and colors of the banner."
+msgstr "Template, Position und Farben des Banners."
+
+#: includes/admin.php:47
+msgid "Banner template"
+msgstr "Banner-Template"
+
+#: includes/admin.php:48
+msgid "Banner position"
+msgstr "Banner-Position"
+
+#: includes/admin.php:49
+msgid "Color scheme"
+msgstr "Farbschema"
+
+#: includes/admin.php:50
+msgid "Primary color"
+msgstr "Primärfarbe"
+
+#: includes/admin.php:51
+msgid "Text color"
+msgstr "Textfarbe"
+
+#: includes/admin.php:52
+msgid "Background color"
+msgstr "Hintergrundfarbe"
+
+#: includes/admin.php:53
+msgid "Branding note"
+msgstr "Branding-Hinweis"
+
+#: includes/admin.php:62
+msgid "Texts (UI)"
+msgstr "Texte (UI)"
+
+#: includes/admin.php:63
+msgid "Adjust the texts shown in the cookie banner."
+msgstr "Passe die Texte im Cookie-Banner an."
+
+#: includes/admin.php:68
+msgid "Title"
+msgstr "Titel"
+
+#: includes/admin.php:69
+msgid "Description text"
+msgstr "Beschreibungstext"
+
+#: includes/admin.php:70
+msgid "“Accept all” button"
+msgstr "Button „Alle akzeptieren“"
+
+#: includes/admin.php:71
+msgid "“Necessary only” button"
+msgstr "Button „Nur Notwendige“"
+
+#: includes/admin.php:72
+msgid "“Save selection” button"
+msgstr "Button „Auswahl speichern“"
+
+#: includes/admin.php:73
+msgid "“Customize” button (opens the detail view)"
+msgstr "Button „Anpassen“ (öffnet Detailansicht)"
+
+#: includes/admin.php:74
+msgid "“Back” link in the detail view"
+msgstr "Link „Zurück“ in der Detailansicht"
+
+#: includes/admin.php:75
+msgid "Privacy policy link text"
+msgstr "Linktext Datenschutzerklärung"
+
+#: includes/admin.php:76
+msgid "Legal notice link text"
+msgstr "Linktext Impressum"
+
+#: includes/admin.php:85
+#: includes/admin.php:877
+msgid "Categories"
+msgstr "Kategorien"
+
+#: includes/admin.php:86
+msgid "Category labels and descriptions. Note: the banner only shows categories that are actually in use, meaning those with active services (“Services & Blocker” tab) or a tracking ID."
+msgstr "Labels und Beschreibungen der Kategorien. Hinweis: Das Banner zeigt nur Kategorien, die tatsächlich genutzt werden — also solche mit aktiven Diensten (Tab „Dienste & Blocker“) oder eingetragenem Tracking."
+
+#: includes/admin.php:91
+msgid "Label: Necessary"
+msgstr "Label: Notwendig"
+
+#: includes/admin.php:92
+msgid "Label: Statistics"
+msgstr "Label: Statistiken"
+
+#: includes/admin.php:93
+msgid "Label: Marketing"
+msgstr "Label: Marketing"
+
+#: includes/admin.php:94
+msgid "Label: Functional"
+msgstr "Label: Funktional"
+
+#: includes/admin.php:95
+msgid "Label: Without consent"
+msgstr "Label: Ohne Einwilligung"
+
+#: includes/admin.php:102
+msgid "Description: Necessary"
+msgstr "Beschreibung: Notwendig"
+
+#: includes/admin.php:103
+msgid "Description: Statistics"
+msgstr "Beschreibung: Statistiken"
+
+#: includes/admin.php:104
+msgid "Description: Marketing"
+msgstr "Beschreibung: Marketing"
+
+#: includes/admin.php:105
+msgid "Description: Functional"
+msgstr "Beschreibung: Funktional"
+
+#: includes/admin.php:106
+msgid "Description: Without consent"
+msgstr "Beschreibung: Ohne Einwilligung"
+
+#: includes/admin.php:115
+msgid "Withdrawing consent & reopening"
+msgstr "Widerruf & erneutes Öffnen"
+
+#: includes/admin.php:116
+msgid "Visitors must be able to change their consent at any time. The floating button and the footer link are there for that."
+msgstr "Besucher müssen ihre Einwilligung jederzeit ändern können — dafür dienen der schwebende Button und der Footer-Link."
+
+#: includes/admin.php:121
+#: includes/admin.php:995
+msgid "Show floating button"
+msgstr "Floating Button anzeigen"
+
+#: includes/admin.php:122
+msgid "Button label"
+msgstr "Button-Label"
+
+#: includes/admin.php:123
+msgid "Floating button position"
+msgstr "Floating Button Position"
+
+#: includes/admin.php:124
+msgid "Floating button style"
+msgstr "Floating Button Stil"
+
+#: includes/admin.php:125
+msgid "Floating button avatar"
+msgstr "FAB Avatar"
+
+#: includes/admin.php:126
+msgid "Button color"
+msgstr "Button-Farbe"
+
+#: includes/admin.php:127
+msgid "Show footer link"
+msgstr "Footer-Link anzeigen"
+
+#: includes/admin.php:136
+msgid "Advanced"
+msgstr "Erweitert"
+
+#: includes/admin.php:137
+msgid "Technical settings. You usually do not need to change these."
+msgstr "Technische Einstellungen — in der Regel keine Änderung nötig."
+
+#: includes/admin.php:142
+msgid "Consent valid for (days)"
+msgstr "Einwilligung gültig für (Tage)"
+
+#: includes/admin.php:143
+msgid "Consent version"
+msgstr "Consent-Version"
+
+#: includes/admin.php:144
+msgid "Storage key"
+msgstr "Storage Key"
+
+#: includes/admin.php:163
+#: includes/admin.php:171
+#: includes/admin.php:172
+msgid "Skit Consent"
+msgstr "Skit Consent"
+
+#: includes/admin.php:164
+#: includes/admin.php:306
+msgid "Consent"
+msgstr "Consent"
+
+#: includes/admin.php:225
+#: includes/frontend.php:346
+msgid "Always active"
+msgstr "Immer aktiv"
+
+#. translators: %s: label of the customize button
+#: includes/admin.php:227
+#, php-format
+msgid "Detail view (after clicking “%s”)"
+msgstr "Detailansicht (Klick auf „%s“)"
+
+#. translators: %s: diviskit.com
+#. translators: %s: linked product homepage (diviskit.com)
+#: includes/admin.php:229
+#: includes/frontend.php:411
+#, php-format
+msgid "Skit Consent – a product by %s"
+msgstr "Skit Consent – ein Produkt von %s"
+
+#: includes/admin.php:230
+#: includes/admin.php:1136
+msgid "Choose avatar"
+msgstr "Avatar auswählen"
+
+#: includes/admin.php:231
+msgid "Use"
+msgstr "Verwenden"
+
+#: includes/admin.php:243
+#: includes/admin.php:277
+#: includes/admin.php:420
+msgid "Getting started"
+msgstr "Erste Schritte"
+
+#: includes/admin.php:244
+#: includes/admin.php:278
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: includes/admin.php:260
+msgid "Skit Consent is active."
+msgstr "Skit Consent ist aktiviert."
+
+#: includes/admin.php:262
+msgid "Set it up in a few steps →"
+msgstr "Jetzt in wenigen Schritten einrichten →"
+
+#: includes/admin.php:279
+msgid "Services & Blocker"
+msgstr "Dienste & Blocker"
+
+#: includes/admin.php:280
+#: includes/admin.php:857
+msgid "Consent log"
+msgstr "Consent-Nachweis"
+
+#: includes/admin.php:288
+#: includes/admin.php:328
+msgid "License"
+msgstr "Lizenz"
+
+#: includes/admin.php:289
+#: includes/admin.php:339
+msgid "Support"
+msgstr "Support"
+
+#: includes/admin.php:292
+msgid "Pro"
+msgstr "Pro"
+
+#: includes/admin.php:305
+msgid "Diviskit"
+msgstr "Diviskit"
+
+#: includes/admin.php:308
+msgid "GDPR consent banner, content blocker & Google Consent Mode v2"
+msgstr "DSGVO-Consent-Banner, Content-Blocker & Google Consent Mode v2"
+
+#: includes/admin.php:310
+msgid "Test banner"
+msgstr "Banner testen"
+
+#: includes/admin.php:312
+msgid "Skit Consent pages"
+msgstr "Skit Consent pages"
+
+#: includes/admin.php:340
+msgid "Your direct line to Diviskit support. License key and version details are attached automatically."
+msgstr "Direkter Draht zum Diviskit-Support — Lizenzschlüssel und Versionsdiagnose werden automatisch angehängt."
+
+#: includes/admin.php:372
+msgid "Link your legal pages"
+msgstr "Rechtsseiten verlinken"
+
+#: includes/admin.php:373
+msgid "Enter the URLs of your privacy policy and legal notice. They appear in the banner."
+msgstr "Trage die URLs deiner Datenschutzerklärung und deines Impressums ein — sie erscheinen im Banner."
+
+#: includes/admin.php:379
+msgid "Add tracking (optional)"
+msgstr "Tracking einbinden (optional)"
+
+#: includes/admin.php:380
+msgid "Enter a GTM or GA4 ID. The plugin sets up Google Consent Mode v2 with regional defaults automatically (EEA, UK, CH: denied until consent is given, granted elsewhere)."
+msgstr "GTM- oder GA4-ID eintragen. Das Plugin setzt automatisch Google Consent Mode v2 mit Region-Defaults (EWR, UK, CH: abgelehnt bis zur Einwilligung — außerhalb erlaubt)."
+
+#: includes/admin.php:385
+msgid "Turn on the blocker"
+msgstr "Blocker aktivieren"
+
+#: includes/admin.php:386
+msgid "The blocker stops external content (YouTube, Google Maps, tracking scripts) from loading without consent. A notice with a “Load content” button takes its place."
+msgstr "Der Blocker verhindert, dass externe Inhalte (YouTube, Google Maps, Tracking-Skripte) ohne Einwilligung laden — sie werden durch einen Hinweis mit „Inhalt laden“-Button ersetzt."
+
+#: includes/admin.php:391
+msgid "Check services"
+msgstr "Dienste prüfen"
+
+#. translators: %d: number of active services
+#: includes/admin.php:394
+#, php-format
+msgid "%d services are active. Only enable what your website actually embeds."
+msgstr "%d Dienste sind aktiv. Aktiviere nur, was deine Website tatsächlich einbindet."
+
+#: includes/admin.php:401
+msgid "Scan website"
+msgstr "Website scannen"
+
+#: includes/admin.php:407
+msgid "Customize appearance"
+msgstr "Aussehen anpassen"
+
+#: includes/admin.php:408
+msgid "Template, colors and texts in the “Settings” tab, with live preview."
+msgstr "Template, Farben und Texte im Tab „Einstellungen“ — mit Live-Vorschau."
+
+#: includes/admin.php:413
+msgid "Test & check the log"
+msgstr "Testen & Nachweis prüfen"
+
+#: includes/admin.php:414
+msgid "Open your website in a private window: the banner must appear, embedded content must be blocked and must load after “Accept all”. Every decision is recorded in the “Consent log” tab."
+msgstr "Öffne deine Website in einem privaten Fenster: Das Banner muss erscheinen, eingebettete Inhalte blockiert sein und nach „Alle akzeptieren“ laden. Jede Entscheidung wird im Tab „Consent-Nachweis“ protokolliert."
+
+#: includes/admin.php:421
+msgid "These steps get your consent banner working. Check marks appear automatically once a step is done."
+msgstr "Diese Schritte führen zur funktionierenden Einwilligung. Haken erscheinen automatisch, sobald ein Schritt erledigt ist."
+
+#: includes/admin.php:431
+msgid "Done"
+msgstr "Erledigt"
+
+#: includes/admin.php:433
+msgid "Optional"
+msgstr "Optional"
+
+#: includes/admin.php:435
+msgid "To do"
+msgstr "Offen"
+
+#: includes/admin.php:440
+msgid "Open"
+msgstr "Öffnen"
+
+#: includes/admin.php:449
+msgid "Help & docs"
+msgstr "Hilfe & Doku"
+
+#: includes/admin.php:450
+msgid "The full guide is available at diviskit.com/en/docs/skit-consent/. It also covers setting up Google Tag Manager and frequently asked questions."
+msgstr "Die ausführliche Anleitung findest du auf diviskit.com/docs/skit-consent/ — auch die Einrichtung von Google Tag Manager und häufige Fragen."
+
+#: includes/admin.php:473
+msgid "The scanner finds external services in your content (including Divi) automatically, locally and without a cloud."
+msgstr "Der Scanner findet externe Dienste in deinen Inhalten (inkl. Divi) automatisch — lokal, ohne Cloud."
+
+#: includes/admin.php:478
+msgid "Last scan: no unrecognized or disabled services found."
+msgstr "Letzter Scan: keine unerkannten oder deaktivierten Dienste gefunden."
+
+#. translators: %d: number of actionable scan findings
+#: includes/admin.php:482
+#, php-format
+msgid "Last scan: %d open finding(s). Enable recognized services or check unknown hosts."
+msgstr "Letzter Scan: %d Fund(e) offen — erkannte Dienste aktivieren oder unbekannte Hosts prüfen."
+
+#: includes/admin.php:504
+msgid "Live preview"
+msgstr "Live-Vorschau"
+
+#: includes/admin.php:505
+msgid "Updates with every change, even before you save."
+msgstr "Aktualisiert sich bei jeder Änderung — auch ohne Speichern."
+
+#: includes/admin.php:527
+msgid "Scan complete. Results are below."
+msgstr "Scan abgeschlossen — Ergebnisse unten."
+
+#: includes/admin.php:528
+msgid "Custom service deleted."
+msgstr "Eigener Dienst gelöscht."
+
+#. translators: %d: number of enabled services
+#: includes/admin.php:541
+#, php-format
+msgid "%d service enabled."
+msgid_plural "%d services enabled."
+msgstr[0] "%d Dienst aktiviert."
+msgstr[1] "%d Dienste aktiviert."
+
+#: includes/admin.php:542
+msgid "Nothing selected, so no services were enabled."
+msgstr "Nichts ausgewählt — es wurden keine Dienste aktiviert."
+
+#. translators: %d: number of adopted hosts
+#: includes/admin.php:552
+#, php-format
+msgid "%d host added as a service and enabled."
+msgid_plural "%d hosts added as services and enabled."
+msgstr[0] "%d Host als Dienst übernommen und aktiviert."
+msgstr[1] "%d Hosts als Dienste übernommen und aktiviert."
+
+#: includes/admin.php:553
+msgid "Nothing added. No hosts were selected or they are already assigned."
+msgstr "Nichts übernommen — keine Hosts ausgewählt oder bereits zugeordnet."
+
+#: includes/admin.php:562
+msgid "No service is active yet. The blocker only works once services are enabled. The website scan above automatically suggests the services your site really embeds."
+msgstr "Noch kein Dienst aktiv — der Blocker greift erst, sobald Dienste aktiviert sind. Der Website-Scan oben schlägt automatisch die Dienste vor, die deine Seite wirklich einbindet."
+
+#: includes/admin.php:572
+msgid "Content blocker"
+msgstr "Content-Blocker"
+
+#: includes/admin.php:575
+msgid "Blocker active"
+msgstr "Blocker aktiv"
+
+#: includes/admin.php:579
+msgid "Block external scripts and embeds until consent is given"
+msgstr "Externe Skripte und Einbettungen bis zur Einwilligung blockieren"
+
+#: includes/admin.php:582
+msgid "Replaces recognized iframes (YouTube, maps …) with a placeholder and a “Load content” button, and holds back recognized scripts until their category is allowed. Works with page caches too."
+msgstr "Ersetzt erkannte iframes (YouTube, Karten …) durch einen Platzhalter mit „Inhalt laden“-Button und hält erkannte Skripte zurück, bis die Kategorie erlaubt ist. Funktioniert auch mit Seiten-Caches."
+
+#: includes/admin.php:586
+msgid "Offer a choice per service in the banner"
+msgstr "Auswahl pro Dienst im Banner anbieten"
+
+#: includes/admin.php:589
+msgid "Visitors can expand categories and allow individual services (e.g. only YouTube, not Spotify). Off = category switches only."
+msgstr "Besucher können Kategorien aufklappen und einzelne Dienste erlauben (z. B. nur YouTube, nicht Spotify). Aus = nur die Kategorie-Schalter."
+
+#: includes/admin.php:595
+msgid "Services"
+msgstr "Dienste"
+
+#: includes/admin.php:596
+msgid "Only enable services your website embeds. Status “Consent”: the blocker holds the service back until its category is allowed. Status “Without consent”: the service always runs and is only disclosed in the banner. Use this only for services without cookies or device access (e.g. cookieless Matomo). Details (provider, purpose, cookies) appear in the banner and in the service declaration ([skit_consent_services])."
+msgstr "Aktiviere nur Dienste, die deine Website einbindet. Status „Einwilligung“: der Blocker hält den Dienst zurück, bis die Kategorie erlaubt ist. Status „Ohne Einwilligung“: der Dienst läuft immer und wird im Banner nur offengelegt — nur für Dienste ohne Cookies/Gerätezugriff (z. B. cookieloses Matomo). Details (Anbieter, Zweck, Cookies) erscheinen im Banner und in der Dienste-Deklaration ([skit_consent_services])."
+
+#: includes/admin.php:599
+msgid "Status"
+msgstr "Status"
+
+#: includes/admin.php:600
+#: includes/pro/stats.php:167
+#: includes/pro/templates.php:559
+msgid "Service"
+msgstr "Dienst"
+
+#: includes/admin.php:601
+#: includes/pro/templates.php:561
+msgid "Detects"
+msgstr "Erkennt"
+
+#: includes/admin.php:602
+#: includes/admin.php:678
+#: includes/admin.php:812
+#: includes/pro/templates.php:560
+msgid "Category"
+msgstr "Kategorie"
+
+#: includes/admin.php:610
+msgid "Off"
+msgstr "Aus"
+
+#: includes/admin.php:611
+#: includes/frontend.php:529
+msgid "Requires consent"
+msgstr "Einwilligung"
+
+#: includes/admin.php:612
+#: includes/options.php:426
+msgid "Without consent"
+msgstr "Ohne Einwilligung"
+
+#: includes/admin.php:622
+msgid "Really delete this service?"
+msgstr "Dienst wirklich löschen?"
+
+#: includes/admin.php:622
+msgid "Delete"
+msgstr "Löschen"
+
+#: includes/admin.php:626
+#: includes/frontend.php:227
+msgid "Details"
+msgstr "Details"
+
+#: includes/admin.php:629
+#: includes/frontend.php:524
+msgid "Provider"
+msgstr "Anbieter"
+
+#: includes/admin.php:632
+#: includes/frontend.php:527
+#: includes/frontend.php:543
+msgid "Purpose"
+msgstr "Zweck"
+
+#: includes/admin.php:635
+msgid "Privacy"
+msgstr "Datenschutz"
+
+#: includes/admin.php:639
+msgid "Cookies"
+msgstr "Cookies"
+
+#: includes/admin.php:659
+msgid "Add a custom service"
+msgstr "Eigenen Dienst hinzufügen"
+
+#: includes/admin.php:660
+msgid "For services that are not in the list. The host pattern is a regular expression without delimiters, e.g. <code>(player\\.example\\.com)</code>. It is matched against the host and path of the URL."
+msgstr "Für Dienste, die nicht in der Liste stehen. Der Host-Pattern ist ein regulärer Ausdruck ohne Delimiter, z. B. <code>(player\\.example\\.com)</code> — er wird gegen Host + Pfad der URL gematcht."
+
+#: includes/admin.php:663
+msgid "Name & pattern"
+msgstr "Name & Pattern"
+
+#: includes/admin.php:665
+msgid "Service name, e.g. “Matomo”"
+msgstr "Dienstname, z. B. „Matomo“"
+
+#: includes/admin.php:670
+msgid "Blocks"
+msgstr "Blockiert"
+
+#: includes/admin.php:688
+msgid "Provider & purpose"
+msgstr "Anbieter & Zweck"
+
+#: includes/admin.php:690
+msgid "Provider (company, address)"
+msgstr "Anbieter (Firma, Adresse)"
+
+#: includes/admin.php:692
+msgid "Purpose, e.g. “Statistics without cookies”"
+msgstr "Zweck, z. B. „Statistik ohne Cookies“"
+
+#: includes/admin.php:706
+msgid "Block your own scripts (for developers)"
+msgstr "Eigene Skripte blockieren (für Entwickler)"
+
+#: includes/admin.php:708
+msgid "You can block scripts that are not in the list manually:"
+msgstr "Skripte, die nicht in der Liste stehen, kannst du manuell sperren:"
+
+#: includes/admin.php:710
+msgid "Inline scripts work the same way, without the src attribute. More services can be registered with the “skit_consent_services” filter."
+msgstr "Inline-Skripte analog ohne src-Attribut. Weitere Dienste lassen sich per Filter „skit_consent_services“ registrieren."
+
+#: includes/admin.php:731
+msgid "Website scan"
+msgstr "Website-Scan"
+
+#: includes/admin.php:733
+msgid "The local scan searches your content (including Divi modules and Theme Builder layouts) and the rendered home page for external services, entirely on your server and without a cloud."
+msgstr "Der lokale Scan durchsucht deine Inhalte (inkl. Divi-Module und Theme-Builder-Layouts) und die gerenderte Startseite nach externen Diensten — komplett auf deinem Server, ohne Cloud."
+
+#. translators: %s: date and time
+#: includes/admin.php:737
+#, php-format
+msgid "Next automatic scan: %s"
+msgstr "Nächster automatischer Scan: %s"
+
+#: includes/admin.php:739
+msgid "With Skit Consent Pro the scan runs automatically every week and alerts you by email when new services appear."
+msgstr "Mit Skit Consent Pro läuft der Scan wöchentlich automatisch — inklusive E-Mail-Alarm bei neuen Diensten."
+
+#: includes/admin.php:744
+msgid "Scan now"
+msgstr "Jetzt scannen"
+
+#. translators: %s: date and time
+#: includes/admin.php:750
+#, php-format
+msgid "Last scan: %s"
+msgstr "Letzter Scan: %s"
+
+#: includes/admin.php:756
+msgid "No scan results yet. Start the scan to detect embedded services."
+msgstr "Noch kein Scan-Ergebnis — starte den Scan, um eingebundene Dienste zu erkennen."
+
+#: includes/admin.php:763
+msgid "Found, not active yet"
+msgstr "Gefunden, noch nicht aktiv"
+
+#: includes/admin.php:770
+#: includes/admin.php:798
+msgid "Host"
+msgstr "Host"
+
+#: includes/admin.php:771
+msgid "Recognized service"
+msgstr "Erkannter Dienst"
+
+#: includes/admin.php:772
+#: includes/admin.php:799
+msgid "Sources"
+msgstr "Quellen"
+
+#: includes/admin.php:785
+msgid "Enable selected services"
+msgstr "Markierte Dienste aktivieren"
+
+#: includes/admin.php:790
+msgid "Unknown third-party hosts"
+msgstr "Unbekannte Dritt-Hosts"
+
+#: includes/admin.php:791
+msgid "These hosts are embedded but not assigned to a service. Check whether they require consent. You can add selected hosts directly as custom services (blocks script/iframe/link; adjust the details in the service table afterwards)."
+msgstr "Diese Hosts werden eingebunden, sind aber keinem Dienst zugeordnet. Prüfe, ob sie consent-pflichtig sind — markierte Hosts kannst du direkt als eigene Dienste übernehmen (blockiert script/iframe/link; Details danach in der Dienste-Tabelle anpassen)."
+
+#: includes/admin.php:818
+msgid "Add selected hosts as services"
+msgstr "Markierte Hosts als Dienste übernehmen"
+
+#. translators: %d: number of hosts
+#: includes/admin.php:827
+#, php-format
+msgid "%d recognized hosts are already assigned to active services"
+msgstr "%d erkannte Hosts sind bereits aktiven Diensten zugeordnet"
+
+#: includes/admin.php:837
+msgid "All clear. No unrecognized or disabled services found."
+msgstr "Alles sauber — keine unerkannten oder deaktivierten Dienste gefunden."
+
+#: includes/admin.php:853
+msgid "Opt-in statistics per category and service are part of Skit Consent Pro."
+msgstr "Opt-in-Statistiken pro Kategorie und Dienst sind Teil von Skit Consent Pro."
+
+#. translators: %d: total number of stored consent records
+#: includes/admin.php:862
+#, php-format
+msgid "%d consents logged. Stored are an anonymous consent ID, the selected categories, the consent version and the time. No IP addresses or other personal data."
+msgstr "%d Einwilligungen protokolliert. Gespeichert werden eine anonyme Einwilligungs-ID, die gewählten Kategorien, die Consent-Version und der Zeitpunkt — keine IP-Adressen oder sonstige personenbezogene Daten."
+
+#: includes/admin.php:869
+msgid "Export CSV"
+msgstr "CSV exportieren"
+
+#: includes/admin.php:875
+msgid "Time"
+msgstr "Zeitpunkt"
+
+#: includes/admin.php:876
+msgid "Consent ID"
+msgstr "Einwilligungs-ID"
+
+#: includes/admin.php:878
+msgid "Version"
+msgstr "Version"
+
+#: includes/admin.php:900
+msgid "No consents logged yet."
+msgstr "Noch keine Einwilligungen protokolliert."
+
+#: includes/admin.php:915
+msgid "Skit Consent Pro"
+msgstr "Skit Consent Pro"
+
+#: includes/admin.php:917
+msgid "The free version covers everything you need to collect consent. Pro takes the ongoing work off your hands and makes the data useful:"
+msgstr "Die Free-Version deckt alles ab, was eine rechtskonforme Einwilligung braucht. Pro nimmt dir die laufende Arbeit ab und macht die Daten nutzbar:"
+
+#: includes/admin.php:920
+msgid "Weekly website scan in the background"
+msgstr "Wöchentlicher Website-Scan im Hintergrund"
+
+#: includes/admin.php:921
+msgid "Email alert as soon as a new third-party host appears"
+msgstr "E-Mail-Alarm, sobald ein neuer Dritt-Host auftaucht"
+
+#: includes/admin.php:922
+msgid "Consent statistics: opt-in rates per category and service"
+msgstr "Consent-Statistik: Opt-in-Raten pro Kategorie und Dienst"
+
+#: includes/admin.php:923
+msgid "License-managed updates right in the WordPress dashboard"
+msgstr "Lizenz-verwaltete Updates direkt im WordPress-Dashboard"
+
+#: includes/admin.php:924
+msgid "Priority support with a built-in ticket panel"
+msgstr "Prioritäts-Support mit eingebautem Ticket-Panel"
+
+#: includes/admin.php:928
+msgid "Buy Skit Consent Pro"
+msgstr "Skit Consent Pro kaufen"
+
+#: includes/admin.php:932
+msgid "After your purchase, upload the Pro ZIP under Plugins → Add New → Upload Plugin. WordPress replaces the free version, and all settings, services and the consent log are kept."
+msgstr "Nach dem Kauf lädst du die Pro-ZIP über Plugins → Installieren → Plugin hochladen hoch. WordPress ersetzt die Free-Version dabei — alle Einstellungen, Dienste und der Consent-Nachweis bleiben erhalten."
+
+#: includes/admin.php:946
+msgid "Optional. If set, the plugin loads GTM only after the Consent Mode update. Leave empty if you do not use Tag Manager."
+msgstr "Optional. Wird eingetragen, lädt das Plugin GTM erst nach dem Consent-Mode-Update. Leer lassen, wenn kein Tag Manager genutzt wird."
+
+#: includes/admin.php:953
+msgid "Optional, only for GA4 without Tag Manager. If you use GTM, set it up there."
+msgstr "Optional — nur für GA4 ohne Tag Manager. Wird GTM genutzt, dort eintragen."
+
+#: includes/admin.php:960
+msgid "Linked in the banner. The page must exist, the link is mandatory."
+msgstr "Wird im Banner verlinkt. Die Seite muss existieren — der Link ist Pflicht."
+
+#: includes/admin.php:967
+msgid "Linked in the banner. Mandatory for German websites (§ 5 DDG)."
+msgstr "Wird im Banner verlinkt. Für deutsche Websites Pflicht (§ 5 DDG)."
+
+#: includes/admin.php:974
+msgid "localStorage key for the stored consent (lowercase letters, numbers and underscores only)."
+msgstr "localStorage-Key für die gespeicherte Einwilligung (nur Kleinbuchstaben, Zahlen, Unterstrich)."
+
+#: includes/admin.php:981
+msgid "The banner is shown again after this period. Common: 180–365 days."
+msgstr "Nach Ablauf wird das Banner erneut gezeigt. Üblich: 180–365 Tage."
+
+#: includes/admin.php:988
+msgid "Increase this to ask all visitors for consent again (e.g. after changing your privacy policy)."
+msgstr "Erhöhen, um alle Besucher erneut um Einwilligung zu bitten (z. B. nach Änderung der Datenschutzerklärung)."
+
+#: includes/admin.php:996
+msgid "Lets visitors change their consent at any time. This is required by law, so it is on by default."
+msgstr "Besucher können ihre Einwilligung damit jederzeit ändern — gesetzlich erforderlich, daher standardmäßig aktiv."
+
+#: includes/admin.php:1010
+msgid "Left"
+msgstr "Links"
+
+#: includes/admin.php:1011
+msgid "Right"
+msgstr "Rechts"
+
+#: includes/admin.php:1021
+msgid "Icon (small round cookie icon)"
+msgstr "Icon (kleines rundes Cookie-Icon)"
+
+#: includes/admin.php:1022
+msgid "Text (pill with label)"
+msgstr "Text (Pill mit Label)"
+
+#: includes/admin.php:1024
+msgid "The label is kept as aria-label/tooltip. If an avatar is set, it is shown in the icon button."
+msgstr "Das Label bleibt als aria-label/tooltip erhalten. Ist ein Avatar gesetzt, wird dieser im Icon-Button angezeigt."
+
+#: includes/admin.php:1032
+msgid "Show “Skit Consent – a product by diviskit.com” in the banner"
+msgstr "„Skit Consent – ein Produkt von diviskit.com“ im Banner anzeigen"
+
+#: includes/admin.php:1039
+msgid "Show a small footer link"
+msgstr "Kleinen Footer-Link anzeigen"
+
+#: includes/admin.php:1060
+msgid "Bar"
+msgstr "Bar"
+
+#: includes/admin.php:1060
+msgid "Full-width bar"
+msgstr "Leiste über die volle Breite"
+
+#: includes/admin.php:1061
+msgid "Card"
+msgstr "Card"
+
+#: includes/admin.php:1061
+msgid "Centered card at the edge"
+msgstr "Zentrierte Karte am Rand"
+
+#: includes/admin.php:1062
+msgid "Modal"
+msgstr "Modal"
+
+#: includes/admin.php:1062
+msgid "Centered with overlay, blocks the page"
+msgstr "Zentriert mit Overlay — blockiert die Seite"
+
+#: includes/admin.php:1063
+msgid "Corner"
+msgstr "Corner"
+
+#: includes/admin.php:1063
+msgid "Small box in the corner"
+msgstr "Kleine Box in der Ecke"
+
+#: includes/admin.php:1085
+msgid "Bottom"
+msgstr "Unten"
+
+#: includes/admin.php:1086
+msgid "Top"
+msgstr "Oben"
+
+#: includes/admin.php:1088
+msgid "Applies to the bar and card templates."
+msgstr "Gilt für Bar- und Card-Template."
+
+#: includes/admin.php:1097
+msgid "Auto (system setting)"
+msgstr "Auto (Systemeinstellung)"
+
+#: includes/admin.php:1098
+msgid "Light"
+msgstr "Hell"
+
+#: includes/admin.php:1099
+msgid "Dark"
+msgstr "Dunkel"
+
+#: includes/admin.php:1137
+msgid "Remove"
+msgstr "Entfernen"
+
+#: includes/admin.php:1146
+msgid "Leave empty to use the banner’s primary color."
+msgstr "Leer lassen = Primärfarbe des Banners."
+
+#. translators: %s: service name, e.g. YouTube
+#: includes/blocker.php:202
+#, php-format
+msgid "This content is loaded from %s. Loading it transfers data to the provider."
+msgstr "Dieser Inhalt wird von %s geladen. Beim Laden werden Daten an den Anbieter übertragen."
+
+#: includes/blocker.php:214
+msgid "Load content"
+msgstr "Inhalt laden"
+
+#. translators: %s: service name
+#: includes/blocker.php:218
+#, php-format
+msgid "Always allow %s"
+msgstr "%s immer erlauben"
+
+#: includes/divi/class-integration.php:152
+#: includes/divi/modules/ConsentButton/module.php:33
+#: includes/frontend.php:453
+#: includes/frontend.php:492
+#: includes/frontend.php:575
+#: includes/options.php:399
+msgid "Cookie settings"
+msgstr "Cookie-Einstellungen"
+
+#: includes/divi/class-integration.php:153
+msgid "Button: Background"
+msgstr "Button: Hintergrund"
+
+#: includes/divi/class-integration.php:154
+msgid "Button: Border"
+msgstr "Button: Rahmen"
+
+#: includes/divi/class-integration.php:155
+msgid "Button: Shadow"
+msgstr "Button: Schattierung"
+
+#: includes/divi/class-integration.php:156
+msgid "Button: Spacing"
+msgstr "Button: Zwischenraum"
+
+#: includes/divi/class-integration.php:157
+msgid "Label"
+msgstr "Beschriftung"
+
+#: includes/divi/class-integration.php:158
+msgid "Leave empty to use the floating button text from the plugin settings."
+msgstr "Leer lassen, um den Floating-Button-Text aus den Plugin-Einstellungen zu verwenden."
+
+#: includes/divi/class-integration.php:159
+msgid "Button style"
+msgstr "Button-Stil"
+
+#: includes/divi/class-integration.php:160
+msgid "Base variant. Fine-tune colors and borders under Design → Button."
+msgstr "Basisvariante — Farben und Rahmen kannst du unter Design → Button feinjustieren."
+
+#: includes/divi/class-integration.php:161
+msgid "Ghost (subtle)"
+msgstr "Ghost (dezent)"
+
+#: includes/divi/class-integration.php:162
+msgid "Secondary"
+msgstr "Sekundär"
+
+#: includes/divi/class-integration.php:163
+msgid "Primary"
+msgstr "Primär"
+
+#: includes/divi/class-integration.php:164
+msgid "Consent button"
+msgstr "Consent-Button"
+
+#: includes/divi/class-integration.php:165
+msgid "Opens the consent window. Visitors can change or withdraw their consent here."
+msgstr "Öffnet das Consent-Fenster — Besucher können ihre Einwilligung hier ändern oder widerrufen."
+
+#. translators: %s: provider name and address
+#: includes/frontend.php:236
+#, php-format
+msgid "Provider: %s"
+msgstr "Anbieter: %s"
+
+#: includes/frontend.php:239
+msgid "Provider’s privacy policy"
+msgstr "Datenschutzerklärung des Anbieters"
+
+#: includes/frontend.php:244
+msgid "Sets no cookies and runs without consent."
+msgstr "Setzt keine Cookies — läuft ohne Einwilligung."
+
+#. translators: %s: comma-separated cookie names
+#: includes/frontend.php:248
+#, php-format
+msgid "Cookies/storage: %s"
+msgstr "Cookies/Speicher: %s"
+
+#: includes/frontend.php:517
+#: includes/pro/policy-generator.php:107
+msgid "Change or withdraw consent"
+msgstr "Einwilligung ändern oder widerrufen"
+
+#: includes/frontend.php:531
+msgid "Not required. Runs without cookies and without accessing your device."
+msgstr "Nicht erforderlich — läuft ohne Cookies und ohne Zugriff auf dein Gerät."
+
+#: includes/frontend.php:532
+msgid "Required. Only loaded after you agree."
+msgstr "Erforderlich — wird erst nach deiner Zustimmung geladen."
+
+#: includes/frontend.php:534
+#: includes/options.php:419
+msgid "Privacy policy"
+msgstr "Datenschutzerklärung"
+
+#: includes/frontend.php:541
+msgid "Cookie"
+msgstr "Cookie"
+
+#: includes/frontend.php:542
+msgid "Duration"
+msgstr "Laufzeit"
+
+#: includes/options.php:38
+#: includes/options.php:54
+#: includes/pro/templates.php:213
+msgid "Video embeds (iframe)"
+msgstr "Video-Einbettungen (iframe)"
+
+#: includes/options.php:39
+#: includes/options.php:69
+#: includes/options.php:196
+#: includes/options.php:211
+#: includes/options.php:223
+#: includes/options.php:235
+msgid "Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Ireland"
+msgstr "Google Ireland Ltd., Gordon House, Barrow Street, Dublin 4, Irland"
+
+#: includes/options.php:41
+msgid "Playback of videos hosted on YouTube."
+msgstr "Wiedergabe von Videos, die auf YouTube gehostet sind."
+
+#: includes/options.php:43
+#: includes/pro/templates.php:84
+msgid "Session"
+msgstr "Sitzung"
+
+#: includes/options.php:43
+msgid "Playback statistics"
+msgstr "Wiedergabe-Statistik"
+
+#: includes/options.php:44
+#: includes/options.php:73
+#: includes/options.php:239
+#: includes/pro/templates.php:272
+#: includes/pro/templates.php:303
+#: includes/pro/templates.php:378
+#: includes/pro/templates.php:379
+#: includes/pro/templates.php:408
+msgid "~6 months"
+msgstr "~6 Monate"
+
+#: includes/options.php:44
+msgid "Bandwidth measurement"
+msgstr "Bandbreiten-Messung"
+
+#: includes/options.php:45
+#: includes/options.php:59
+#: includes/options.php:142
+#: includes/options.php:143
+#: includes/options.php:200
+#: includes/options.php:201
+#: includes/pro/templates.php:422
+msgid "~2 years"
+msgstr "~2 Jahre"
+
+#: includes/options.php:45
+msgid "Google consent status"
+msgstr "Google-Einwilligungsstatus"
+
+#: includes/options.php:57
+msgid "Playback of videos hosted on Vimeo."
+msgstr "Wiedergabe von Videos, die auf Vimeo gehostet sind."
+
+#: includes/options.php:59
+msgid "Player usage statistics"
+msgstr "Nutzungs-Statistik des Players"
+
+#: includes/options.php:68
+msgid "Maps: iframe, Maps API and Divi map module"
+msgstr "Karten: iframe, Maps-API und Divi-Kartenmodul"
+
+#: includes/options.php:71
+msgid "Display of interactive maps and location information."
+msgstr "Darstellung interaktiver Karten und Standort-Informationen."
+
+#: includes/options.php:73
+msgid "Google preferences & personalization"
+msgstr "Google-Einstellungen & -Personalisierung"
+
+#: includes/options.php:82
+msgid "Map embeds (iframe)"
+msgstr "Karten-Einbettungen (iframe)"
+
+#: includes/options.php:85
+msgid "Display of interactive maps (open-source map service)."
+msgstr "Darstellung interaktiver Karten (Open-Source-Kartendienst)."
+
+#: includes/options.php:94
+#: includes/options.php:108
+#: includes/pro/templates.php:253
+msgid "Audio embeds (iframe)"
+msgstr "Audio-Einbettungen (iframe)"
+
+#: includes/options.php:95
+msgid "Spotify AB, Regeringsgatan 19, 111 53 Stockholm, Sweden"
+msgstr "Spotify AB, Regeringsgatan 19, 111 53 Stockholm, Schweden"
+
+#: includes/options.php:97
+msgid "Playback of music and podcasts from Spotify."
+msgstr "Wiedergabe von Musik und Podcasts aus Spotify."
+
+#: includes/options.php:99
+#: includes/pro/templates.php:49
+#: includes/pro/templates.php:64
+#: includes/pro/templates.php:100
+#: includes/pro/templates.php:114
+#: includes/pro/templates.php:115
+#: includes/pro/templates.php:129
+#: includes/pro/templates.php:157
+#: includes/pro/templates.php:159
+#: includes/pro/templates.php:173
+#: includes/pro/templates.php:201
+#: includes/pro/templates.php:232
+#: includes/pro/templates.php:286
+#: includes/pro/templates.php:346
+#: includes/pro/templates.php:394
+#: includes/pro/templates.php:453
+#: includes/pro/templates.php:505
+msgid "~1 year"
+msgstr "~1 Jahr"
+
+#: includes/options.php:99
+#: includes/pro/templates.php:258
+msgid "Player session"
+msgstr "Player-Sitzung"
+
+#: includes/options.php:109
+msgid "SoundCloud Global Limited & Co. KG, Berlin, Germany"
+msgstr "SoundCloud Global Limited & Co. KG, Berlin, Deutschland"
+
+#: includes/options.php:111
+msgid "Playback of audio content from SoundCloud."
+msgstr "Wiedergabe von Audio-Inhalten aus SoundCloud."
+
+#: includes/options.php:113
+msgid "~10 years"
+msgstr "~10 Jahre"
+
+#: includes/options.php:113
+msgid "Anonymous usage ID"
+msgstr "Anonyme Nutzungskennung"
+
+#: includes/options.php:122
+msgid "Pixel, widgets and embedded posts"
+msgstr "Pixel, Widgets und Embed-Posts"
+
+#: includes/options.php:123
+msgid "Meta Platforms Ireland Ltd., 4 Grand Canal Square, Dublin 2, Ireland"
+msgstr "Meta Platforms Ireland Ltd., 4 Grand Canal Square, Dublin 2, Irland"
+
+#: includes/options.php:125
+msgid "Social media embeds, pixel and conversion measurement."
+msgstr "Social-Media-Einbettungen, Pixel und Conversion-Messung."
+
+#: includes/options.php:127
+#: includes/options.php:128
+#: includes/pro/templates.php:143
+#: includes/pro/templates.php:187
+#: includes/pro/templates.php:218
+msgid "~3 months"
+msgstr "~3 Monate"
+
+#: includes/options.php:127
+msgid "Ad measurement (pixel)"
+msgstr "Werbe-Messung (Pixel)"
+
+#: includes/options.php:128
+#: includes/options.php:143
+msgid "Ad personalization"
+msgstr "Anzeigen-Personalisierung"
+
+#: includes/options.php:137
+msgid "Widgets and embedded posts"
+msgstr "Widgets und eingebettete Posts"
+
+#: includes/options.php:140
+msgid "Embedded posts and timeline widgets from X (Twitter)."
+msgstr "Eingebettete Posts und Timeline-Widgets von X (Twitter)."
+
+#: includes/options.php:142
+msgid "Guest ID"
+msgstr "Gast-Kennung"
+
+#: includes/options.php:156
+msgid "Matomo hosted by InnoCraft (*.matomo.cloud)."
+msgstr "Von InnoCraft gehostetes Matomo (*.matomo.cloud)."
+
+#: includes/options.php:157
+msgid "InnoCraft Ltd., 150 Willis St, Wellington, New Zealand"
+msgstr "InnoCraft Ltd., 150 Willis St, Wellington, Neuseeland"
+
+#: includes/options.php:159
+#: includes/options.php:181
+#: includes/options.php:198
+msgid "Audience measurement and website usage analysis."
+msgstr "Reichweitenmessung und Nutzungsanalyse der Website."
+
+#: includes/options.php:161
+#: includes/options.php:183
+#: includes/pro/templates.php:82
+msgid "~13 months"
+msgstr "~13 Monate"
+
+#: includes/options.php:161
+#: includes/options.php:183
+#: includes/pro/templates.php:49
+#: includes/pro/templates.php:64
+#: includes/pro/templates.php:157
+#: includes/pro/templates.php:331
+#: includes/pro/templates.php:346
+#: includes/pro/templates.php:378
+#: includes/pro/templates.php:408
+#: includes/pro/templates.php:422
+msgid "Visitor ID"
+msgstr "Besucher-Kennung"
+
+#: includes/options.php:162
+#: includes/options.php:184
+#: includes/pro/templates.php:50
+#: includes/pro/templates.php:380
+#: includes/pro/templates.php:506
+msgid "30 minutes"
+msgstr "30 Minuten"
+
+#: includes/options.php:162
+#: includes/options.php:184
+#: includes/pro/templates.php:50
+#: includes/pro/templates.php:84
+#: includes/pro/templates.php:158
+msgid "Session state"
+msgstr "Sitzungszustand"
+
+#: includes/options.php:178
+msgid "Self-hosted Matomo (any domain). Cookieless operation (disableCookies, IP truncation) may be permitted without consent. In that case use the status “Without consent”."
+msgstr "Selbst gehostetes Matomo (beliebige Domain). Cookieless-Betrieb (disableCookies, IP-Kürzung) kann ohne Einwilligung zulässig sein — dann Status „Ohne Einwilligung“."
+
+#: includes/options.php:179
+msgid "Operator of this website (self-hosted, not shared with third parties)"
+msgstr "Betreiber dieser Website (selbst gehostet, keine Weitergabe an Dritte)"
+
+#: includes/options.php:195
+msgid "GA4/gtag measurement"
+msgstr "GA4-/gtag-Messung"
+
+#: includes/options.php:200
+msgid "Distinguishing visitors"
+msgstr "Unterscheidung von Besuchern"
+
+#: includes/options.php:201
+msgid "Session state (per property)"
+msgstr "Sitzungszustand (pro Property)"
+
+#: includes/options.php:210
+msgid "Tag container that can load any script (analytics, ads, pixels). Adjust the category if needed."
+msgstr "Tag-Container — kann beliebige Skripte laden (Analytics, Ads, Pixel). Kategorie ggf. anpassen."
+
+#: includes/options.php:213
+msgid "Delivery and management of tracking and marketing tags."
+msgstr "Ausspielen und Verwalten von Tracking- und Marketing-Tags."
+
+#: includes/options.php:222
+msgid "Externally loaded fonts. Better: host fonts locally, then no consent is needed."
+msgstr "Extern geladene Schriften. Besser: Fonts lokal hosten — dann ist kein Consent nötig."
+
+#: includes/options.php:225
+msgid "Web fonts loaded from Google servers when a page is opened (IP transfer)."
+msgstr "Webschriften, die beim Seitenaufruf von Google-Servern geladen werden (IP-Übertragung)."
+
+#: includes/options.php:234
+msgid "Caution: blocking reCAPTCHA can make forms unusable."
+msgstr "Achtung: blockierte reCAPTCHA kann Formulare unbrauchbar machen."
+
+#: includes/options.php:237
+msgid "Spam protection for forms (bot detection)."
+msgstr "Spam-Schutz für Formulare (Bot-Erkennung)."
+
+#: includes/options.php:239
+msgid "Bot risk analysis"
+msgstr "Bot-Risikoanalyse"
+
+#: includes/options.php:266
+msgid "Custom service"
+msgstr "Eigener Dienst"
+
+#: includes/options.php:328
+msgid "Consent storage"
+msgstr "Einwilligungs-Speicher"
+
+#: includes/options.php:329
+msgid "Operator of this website"
+msgstr "Betreiber dieser Website"
+
+#. translators: 1: localStorage key, 2: lifetime in days
+#: includes/options.php:332
+#, php-format
+msgid "Stores your choice in this banner (localStorage “%1$s”, %2$d days) so you are not asked again on every visit."
+msgstr "Speichert deine Auswahl in diesem Banner (localStorage „%1$s“, %2$d Tage), damit sie nicht bei jedem Besuch erneut abgefragt wird."
+
+#. translators: %d: number of days
+#: includes/options.php:340
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d Tag"
+msgstr[1] "%d Tage"
+
+#: includes/options.php:341
+msgid "Consent decision (localStorage)"
+msgstr "Consent-Entscheidung (localStorage)"
+
+#: includes/options.php:412
+msgid "We respect your privacy"
+msgstr "Wir respektieren deine Privatsphäre"
+
+#: includes/options.php:413
+msgid "We use cookies & external services. You decide what gets loaded."
+msgstr "Wir nutzen Cookies & externe Dienste. Du entscheidest, was geladen wird."
+
+#: includes/options.php:414
+msgid "Accept all"
+msgstr "Alle akzeptieren"
+
+#: includes/options.php:415
+#: includes/pro/stats.php:133
+#: includes/pro/stats.php:149
+msgid "Necessary only"
+msgstr "Nur Notwendige"
+
+#: includes/options.php:416
+msgid "Save selection"
+msgstr "Auswahl speichern"
+
+#: includes/options.php:417
+msgid "Customize"
+msgstr "Anpassen"
+
+#: includes/options.php:418
+msgid "Back"
+msgstr "Zurück"
+
+#: includes/options.php:420
+msgid "Legal notice"
+msgstr "Impressum"
+
+#: includes/options.php:422
+msgid "Necessary"
+msgstr "Notwendig"
+
+#: includes/options.php:423
+#: includes/pro/templates.php:567
+msgid "Statistics"
+msgstr "Statistiken"
+
+#: includes/options.php:424
+#: includes/pro/templates.php:568
+msgid "Marketing"
+msgstr "Marketing"
+
+#: includes/options.php:425
+#: includes/pro/templates.php:566
+msgid "Functional"
+msgstr "Funktional"
+
+#: includes/options.php:428
+msgid "Required for the basic functions of the website."
+msgstr "Erforderlich für die Grundfunktionen der Website."
+
+#: includes/options.php:429
+msgid "Helps us understand how visitors use the website (e.g. GA4)."
+msgstr "Hilft uns zu verstehen, wie Besucher die Website nutzen (z. B. GA4)."
+
+#: includes/options.php:430
+msgid "Used to show personalized advertising."
+msgstr "Wird verwendet, um personalisierte Werbung anzuzeigen."
+
+#: includes/options.php:431
+msgid "External content such as videos, maps or music."
+msgstr "Externe Inhalte wie Videos, Karten oder Musik."
+
+#: includes/options.php:432
+msgid "These services run without consent because they set no cookies and store no information on your device. See the privacy policy for details."
+msgstr "Diese Dienste laufen ohne Einwilligung, weil sie keine Cookies setzen und keine Informationen auf deinem Gerät speichern. Details in der Datenschutzerklärung."
+
+#: includes/options.php:506
+msgid "The custom service was not saved. Please check the name and that the host pattern is valid (regex without delimiters)."
+msgstr "Der eigene Dienst wurde nicht gespeichert — bitte Name und gültigen Host-Pattern (Regex ohne Delimiter) prüfen."
+
+#: includes/pro/ab-testing.php:71
+msgid "Banner A/B test"
+msgstr "Banner-A/B-Test"
+
+#: includes/pro/ab-testing.php:73
+msgid "Test a second banner variant (B) against the current configuration (A). New visitors randomly see A or B. You will find the results in the “Consent log” tab."
+msgstr "Teste eine zweite Banner-Variante (B) gegen die aktuelle Konfiguration (A). Neue Besucher sehen zufällig A oder B — die Auswertung findest du im Tab „Nachweis“."
+
+#: includes/pro/ab-testing.php:79
+#: includes/pro/stats.php:143
+msgid "A/B test"
+msgstr "A/B-Test"
+
+#: includes/pro/ab-testing.php:84
+msgid "Show variant B to 50% of new visitors"
+msgstr "Variante B an 50% der neuen Besucher ausspielen"
+
+#: includes/pro/ab-testing.php:89
+msgid "Layout (B)"
+msgstr "Layout (B)"
+
+#: includes/pro/ab-testing.php:92
+#, php-format
+msgid "Same as A (%s)"
+msgstr "Wie A (%s)"
+
+#: includes/pro/ab-testing.php:100
+msgid "Accent color (B)"
+msgstr "Akzentfarbe (B)"
+
+#: includes/pro/ab-testing.php:103
+msgid "Hex color, e.g. #7c3aed. Empty = same as A."
+msgstr "Hex-Farbe, z.&nbsp;B. #7c3aed — leer = wie A."
+
+#: includes/pro/ab-testing.php:107
+msgid "Title (B)"
+msgstr "Titel (B)"
+
+#: includes/pro/ab-testing.php:113
+msgid "Text (B)"
+msgstr "Text (B)"
+
+#: includes/pro/ab-testing.php:116
+msgid "All empty fields use the values of variant A."
+msgstr "Alle leeren Felder übernehmen die Werte von Variante A."
+
+#: includes/pro/ab-testing.php:120
+msgid "Button text (B)"
+msgstr "Button-Text (B)"
+
+#: includes/pro/ab-testing.php:127
+msgid "Interim results"
+msgstr "Zwischenstand"
+
+#: includes/pro/ab-testing.php:129
+#: includes/pro/ab-testing.php:130
+#: includes/pro/stats.php:147
+msgid "Decisions"
+msgstr "Entscheidungen"
+
+#: includes/pro/ab-testing.php:129
+#: includes/pro/ab-testing.php:130
+msgid "accept everything"
+msgstr "akzeptieren alles"
+
+#: includes/pro/geo-regions.php:82
+msgid "Regional banner display"
+msgstr "Regionale Banner-Anzeige"
+
+#: includes/pro/geo-regions.php:84
+msgid "Prior consent is mandatory in the EU, the EEA, the UK and Switzerland. Visitors from regions without an opt-in requirement (e.g. the USA) do not need the banner. The “granted” Consent Mode defaults apply there and blocked content loads immediately."
+msgstr "In der EU, im EWR, in UK und der Schweiz ist eine vorherige Einwilligung Pflicht. Besucher aus Regionen ohne Opt-in-Pflicht (z. B. USA) brauchen das Banner nicht — dort greifen die „granted“-Consent-Mode-Defaults und blockierte Inhalte laden sofort."
+
+#: includes/pro/geo-regions.php:90
+msgid "Show banner"
+msgstr "Banner anzeigen"
+
+#: includes/pro/geo-regions.php:93
+msgid "To all visitors (default)"
+msgstr "Für alle Besucher (Standard)"
+
+#: includes/pro/geo-regions.php:94
+msgid "Only in opt-in regions (EU/EEA/UK/CH)"
+msgstr "Nur in Opt-in-Regionen (EU/EWR/UK/CH)"
+
+#: includes/pro/geo-regions.php:97
+msgid "Detected from the browser’s time zone (no GeoIP service, cache-compatible). Unclear time zones count as regulated, so when in doubt the banner is shown rather than hidden. All visitors can still withdraw consent (footer link/button)."
+msgstr "Erkennung über die Zeitzone des Browsers (kein GeoIP-Dienst, cache-kompatibel). Unklare Zeitzonen zählen als reguliert — das Banner wird im Zweifel eher gezeigt als versteckt. Die Widerrufs-Möglichkeit (Footer-Link/Button) bleibt für alle Besucher verfügbar."
+
+#: includes/pro/policy-generator.php:22
+#: includes/pro/policy-generator.php:141
+msgid "Cookie policy"
+msgstr "Cookie-Richtlinie"
+
+#: includes/pro/policy-generator.php:47
+msgid "Generate cookie policy"
+msgstr "Cookie-Richtlinie generieren"
+
+#: includes/pro/policy-generator.php:49
+msgid "Policy page created as a draft. Please review it, then publish it."
+msgstr "Richtlinien-Seite als Entwurf angelegt — bitte prüfen und dann veröffentlichen."
+
+#: includes/pro/policy-generator.php:52
+msgid "Creates a complete page as a draft: introduction, legal bases, category explanations and withdrawal information, with the live service declaration ([skit_consent_services]) embedded so the service table always stays up to date."
+msgstr "Erstellt eine komplette Seite als Entwurf: Einleitung, Rechtsgrundlagen, Kategorie-Erklärungen und Widerrufs-Hinweise — mit eingebetteter Live-Dienste-Deklaration ([skit_consent_services]), sodass die Dienste-Tabelle immer aktuell bleibt."
+
+#: includes/pro/policy-generator.php:55
+msgid "Note:"
+msgstr "Hinweis:"
+
+#: includes/pro/policy-generator.php:56
+msgid "The generated text is a template. Please check it against your own situation before publishing. It does not replace legal advice or a complete privacy policy."
+msgstr "Der erzeugte Text ist eine Vorlage — bitte vor Veröffentlichung auf die eigenen Verhältnisse prüfen. Er ersetzt keine Rechtsberatung und keine vollständige Datenschutzerklärung."
+
+#: includes/pro/policy-generator.php:60
+msgid "Already generated:"
+msgstr "Bereits generiert:"
+
+#: includes/pro/policy-generator.php:61
+msgid "Edit page"
+msgstr "Seite bearbeiten"
+
+#: includes/pro/policy-generator.php:62
+msgid "View"
+msgstr "Ansehen"
+
+#: includes/pro/policy-generator.php:64
+msgid "The button opens this page in the editor instead of creating a second one."
+msgstr "Der Button öffnet diese Seite im Editor statt eine zweite anzulegen."
+
+#: includes/pro/policy-generator.php:68
+msgid "Edit policy page"
+msgstr "Richtlinien-Seite bearbeiten"
+
+#: includes/pro/policy-generator.php:68
+msgid "Create policy page"
+msgstr "Richtlinien-Seite erstellen"
+
+#: includes/pro/policy-generator.php:90
+msgid "This website uses cookies and similar technologies. Cookies are small text files stored on your device to provide the website technically and, only with your consent, to embed external services."
+msgstr "Diese Website verwendet Cookies und vergleichbare Technologien. Cookies sind kleine Textdateien, die auf deinem Gerät gespeichert werden, um die Website technisch bereitzustellen und — nur mit deiner Einwilligung — externe Dienste einzubinden."
+
+#: includes/pro/policy-generator.php:92
+msgid "Legal basis"
+msgstr "Rechtsgrundlage"
+
+#: includes/pro/policy-generator.php:93
+msgid "We set technically necessary cookies on the basis of § 25 (2) TDDDG. All other cookies and embedded services are only loaded after your explicit consent (§ 25 (1) TDDDG in conjunction with Art. 6 (1) (a) GDPR)."
+msgstr "Technisch notwendige Cookies setzen wir auf Grundlage von § 25 Abs. 2 TDDDG ein. Alle weiteren Cookies und eingebundenen Dienste werden erst nach deiner ausdrücklichen Einwilligung geladen (§ 25 Abs. 1 TDDDG i. V. m. Art. 6 Abs. 1 lit. a DSGVO)."
+
+#: includes/pro/policy-generator.php:95
+msgid "Cookie categories"
+msgstr "Cookie-Kategorien"
+
+#: includes/pro/policy-generator.php:103
+msgid "Services and cookies used"
+msgstr "Eingesetzte Dienste und Cookies"
+
+#: includes/pro/policy-generator.php:104
+msgid "The following overview lists the services enabled on this website with provider, purpose and the cookies they set:"
+msgstr "Die folgende Übersicht listet die auf dieser Website aktivierten Dienste mit Anbieter, Zweck und den gesetzten Cookies:"
+
+#: includes/pro/policy-generator.php:108
+msgid "You can change or withdraw your consent at any time with effect for the future:"
+msgstr "Deine Einwilligung kannst du jederzeit mit Wirkung für die Zukunft ändern oder widerrufen:"
+
+#: includes/pro/policy-generator.php:109
+msgid "Open cookie settings"
+msgstr "Cookie-Einstellungen öffnen"
+
+#. translators: %d: storage duration in months
+#: includes/pro/policy-generator.php:112
+#, php-format
+msgid "Your consent is stored for about %d months. After that you will be asked for your decision again."
+msgstr "Deine Einwilligung wird für ca. %d Monate gespeichert. Danach wirst du erneut um deine Entscheidung gebeten."
+
+#. translators: %s: generation date
+#: includes/pro/policy-generator.php:118
+#, php-format
+msgid "Last updated: %s"
+msgstr "Stand dieser Richtlinie: %s"
+
+#. translators: 1: host name, 2: known service label
+#: includes/pro/scan-automation.php:69
+#, php-format
+msgid "%1$s — known service: %2$s (not enabled yet)"
+msgstr "%1$s — bekannter Dienst: %2$s (noch nicht aktiviert)"
+
+#. translators: %s: host name
+#: includes/pro/scan-automation.php:72
+#, php-format
+msgid "%s — unknown third-party host (add it as a custom service if needed)"
+msgstr "%s — unbekannter Dritt-Host (ggf. als eigenen Dienst anlegen)"
+
+#. translators: %s: site name
+#: includes/pro/scan-automation.php:80
+#, php-format
+msgid "[%s] Skit Consent: new services detected"
+msgstr "[%s] Skit Consent: neue Dienste erkannt"
+
+#: includes/pro/scan-automation.php:83
+msgid "The weekly Skit Consent scan found new third-party hosts on your website:"
+msgstr "Der wöchentliche Skit-Consent-Scan hat neue Dritt-Hosts auf deiner Website gefunden:"
+
+#: includes/pro/scan-automation.php:85
+msgid "Check the scan results and enable or declare the services. Otherwise they load without consent:"
+msgstr "Prüfe die Scan-Ergebnisse und aktiviere bzw. deklariere die Dienste — sonst werden sie ohne Einwilligung geladen:"
+
+#: includes/pro/scan-automation.php:134
+msgid "Automation"
+msgstr "Automatisierung"
+
+#: includes/pro/scan-automation.php:144
+msgid "Automatic website scan"
+msgstr "Automatischer Website-Scan"
+
+#: includes/pro/scan-automation.php:146
+msgid "The scanner searches your content and home page every week in the background and notifies you by email as soon as a new third-party host appears, before it loads unnoticed without consent."
+msgstr "Der Scanner durchsucht Inhalte und Startseite wöchentlich im Hintergrund und benachrichtigt dich per E-Mail, sobald ein neuer Dritt-Host auftaucht — bevor er unbemerkt ohne Einwilligung lädt."
+
+#: includes/pro/scan-automation.php:152
+msgid "Weekly scan"
+msgstr "Wöchentlicher Scan"
+
+#: includes/pro/scan-automation.php:157
+msgid "Scan automatically every week"
+msgstr "Jede Woche automatisch scannen"
+
+#. translators: %s: date+time of the next scheduled scan
+#: includes/pro/scan-automation.php:163
+#, php-format
+msgid "Next run: %s"
+msgstr "Nächster Lauf: %s"
+
+#: includes/pro/scan-automation.php:165
+msgid "No scan is currently scheduled."
+msgstr "Aktuell kein Scan eingeplant."
+
+#: includes/pro/scan-automation.php:172
+msgid "Email alert"
+msgstr "E-Mail-Alarm"
+
+#: includes/pro/scan-automation.php:177
+msgid "Send an email when new third-party hosts appear"
+msgstr "Bei neuen Dritt-Hosts eine E-Mail senden"
+
+#: includes/pro/scan-automation.php:182
+msgid "Recipient"
+msgstr "Empfänger"
+
+#: includes/pro/scan-automation.php:185
+msgid "Empty = the website’s administrator email address."
+msgstr "Leer = die Administrator-E-Mail-Adresse der Website."
+
+#: includes/pro/stats.php:122
+msgid "Analytics"
+msgstr "Statistik"
+
+#: includes/pro/stats.php:124
+#, php-format
+msgid "%d consents in total, %d of them in the last 30 days."
+msgstr "%d Einwilligungen gesamt, davon %d in den letzten 30 Tagen."
+
+#: includes/pro/stats.php:129
+#: includes/pro/stats.php:148
+msgid "Accepted all"
+msgstr "Alle akzeptiert"
+
+#: includes/pro/stats.php:146
+msgid "Variant"
+msgstr "Variante"
+
+#: includes/pro/stats.php:164
+msgid "Opt-in rate per service"
+msgstr "Opt-in-Rate pro Dienst"
+
+#: includes/pro/stats.php:168
+msgid "Allowed"
+msgstr "Erlaubt"
+
+#: includes/pro/templates.php:32
+msgid "Cookieless statistics, but loaded from the Plausible host, so it must be declared."
+msgstr "Cookielose Statistik — lädt aber vom Plausible-Host, daher deklarationspflichtig."
+
+#: includes/pro/templates.php:33
+msgid "Plausible Insights OÜ, Västriku tn 2, Tartu, Estonia"
+msgstr "Plausible Insights OÜ, Västriku tn 2, Tartu, Estland"
+
+#: includes/pro/templates.php:35
+msgid "Audience measurement without cookies."
+msgstr "Reichweitenmessung ohne Cookies."
+
+#: includes/pro/templates.php:44
+msgid "Heatmaps, session recordings and surveys."
+msgstr "Heatmaps, Session-Recordings und Umfragen."
+
+#: includes/pro/templates.php:47
+#: includes/pro/templates.php:62
+msgid "User behavior analysis (heatmaps, recordings)."
+msgstr "Analyse des Nutzerverhaltens (Heatmaps, Aufzeichnungen)."
+
+#: includes/pro/templates.php:59
+msgid "Heatmaps and session recordings by Microsoft."
+msgstr "Heatmaps und Session-Recordings von Microsoft."
+
+#: includes/pro/templates.php:60
+#: includes/pro/templates.php:153
+msgid "Microsoft Ireland Operations Ltd., South County Business Park, Dublin, Ireland"
+msgstr "Microsoft Ireland Operations Ltd., South County Business Park, Dublin, Irland"
+
+#: includes/pro/templates.php:65
+#: includes/pro/templates.php:99
+#: includes/pro/templates.php:158
+msgid "1 day"
+msgstr "1 Tag"
+
+#: includes/pro/templates.php:65
+msgid "Session grouping"
+msgstr "Sitzungs-Gruppierung"
+
+#: includes/pro/templates.php:77
+msgid "Conversion pixel and embedded TikTok videos."
+msgstr "Conversion-Pixel und eingebettete TikTok-Videos."
+
+#: includes/pro/templates.php:78
+msgid "TikTok Technology Limited, 10 Earlsfort Terrace, Dublin, Ireland"
+msgstr "TikTok Technology Limited, 10 Earlsfort Terrace, Dublin, Irland"
+
+#: includes/pro/templates.php:80
+msgid "Ad measurement, conversion tracking and video embeds."
+msgstr "Werbe-Messung, Conversion-Tracking und Video-Einbettungen."
+
+#: includes/pro/templates.php:82
+#: includes/pro/templates.php:143
+msgid "Ad measurement"
+msgstr "Werbe-Messung"
+
+#: includes/pro/templates.php:83
+#: includes/pro/templates.php:98
+msgid "30 days"
+msgstr "30 Tage"
+
+#: includes/pro/templates.php:83
+msgid "Click ID for attribution"
+msgstr "Click-ID für Attribution"
+
+#: includes/pro/templates.php:93
+msgid "Conversion tracking for LinkedIn Ads."
+msgstr "Conversion-Tracking für LinkedIn Ads."
+
+#: includes/pro/templates.php:94
+msgid "LinkedIn Ireland Unlimited Company, Wilton Place, Dublin 2, Ireland"
+msgstr "LinkedIn Ireland Unlimited Company, Wilton Place, Dublin 2, Irland"
+
+#: includes/pro/templates.php:96
+msgid "Conversion measurement and retargeting for LinkedIn advertising."
+msgstr "Conversion-Messung und Retargeting für LinkedIn-Werbung."
+
+#: includes/pro/templates.php:98
+msgid "Conversion attribution"
+msgstr "Conversion-Attribution"
+
+#: includes/pro/templates.php:99
+msgid "Routing/load balancing"
+msgstr "Routing/Lastverteilung"
+
+#: includes/pro/templates.php:100
+msgid "Browser ID"
+msgstr "Browser-Kennung"
+
+#: includes/pro/templates.php:109
+msgid "Conversion pixel and embedded pins/boards."
+msgstr "Conversion-Pixel und eingebettete Pins/Boards."
+
+#: includes/pro/templates.php:110
+msgid "Pinterest Europe Ltd., Palmerston House, Dublin 2, Ireland"
+msgstr "Pinterest Europe Ltd., Palmerston House, Dublin 2, Irland"
+
+#: includes/pro/templates.php:112
+msgid "Ad measurement and embedding of Pinterest content."
+msgstr "Werbe-Messung und Einbettung von Pinterest-Inhalten."
+
+#: includes/pro/templates.php:114
+msgid "Usage ID without login"
+msgstr "Nutzungskennung ohne Login"
+
+#: includes/pro/templates.php:115
+msgid "Conversion tracking"
+msgstr "Conversion-Tracking"
+
+#: includes/pro/templates.php:124
+msgid "Conversion tracking for Snapchat Ads."
+msgstr "Conversion-Tracking für Snapchat Ads."
+
+#: includes/pro/templates.php:127
+msgid "Ad measurement and retargeting for Snapchat Ads."
+msgstr "Werbe-Messung und Retargeting für Snapchat Ads."
+
+#: includes/pro/templates.php:129
+msgid "Attribution"
+msgstr "Attribution"
+
+#: includes/pro/templates.php:138
+msgid "Conversion tracking for Reddit Ads."
+msgstr "Conversion-Tracking für Reddit Ads."
+
+#: includes/pro/templates.php:139
+msgid "Reddit Netherlands B.V., Singel 540, Amsterdam, Netherlands"
+msgstr "Reddit Netherlands B.V., Singel 540, Amsterdam, Niederlande"
+
+#: includes/pro/templates.php:141
+msgid "Ad measurement and retargeting for Reddit Ads."
+msgstr "Werbe-Messung und Retargeting für Reddit Ads."
+
+#: includes/pro/templates.php:152
+msgid "Universal Event Tracking for Microsoft Ads."
+msgstr "Universal Event Tracking für Microsoft Ads."
+
+#: includes/pro/templates.php:155
+msgid "Conversion measurement and retargeting for Microsoft Advertising."
+msgstr "Conversion-Messung und Retargeting für Microsoft Advertising."
+
+#: includes/pro/templates.php:159
+msgid "Microsoft user ID"
+msgstr "Microsoft-Nutzerkennung"
+
+#: includes/pro/templates.php:168
+#: includes/pro/templates.php:182
+msgid "Content recommendation widgets."
+msgstr "Content-Recommendation-Widgets."
+
+#: includes/pro/templates.php:171
+#: includes/pro/templates.php:185
+msgid "Display of personalized content recommendations."
+msgstr "Anzeige personalisierter Inhalte-Empfehlungen."
+
+#: includes/pro/templates.php:173
+msgid "User ID for recommendations"
+msgstr "Nutzerkennung für Empfehlungen"
+
+#: includes/pro/templates.php:187
+#: includes/pro/templates.php:453
+msgid "User ID"
+msgstr "Nutzerkennung"
+
+#: includes/pro/templates.php:196
+msgid "Retargeting tag."
+msgstr "Retargeting-Tag."
+
+#: includes/pro/templates.php:197
+msgid "Criteo SA, 32 Rue Blanche, Paris, France"
+msgstr "Criteo SA, 32 Rue Blanche, Paris, Frankreich"
+
+#: includes/pro/templates.php:199
+msgid "Retargeting and personalized advertising."
+msgstr "Retargeting und personalisierte Werbung."
+
+#: includes/pro/templates.php:201
+msgid "User ID for retargeting"
+msgstr "Nutzerkennung für Retargeting"
+
+#: includes/pro/templates.php:214
+msgid "Dailymotion SA, 140 boulevard Malesherbes, Paris, France"
+msgstr "Dailymotion SA, 140 boulevard Malesherbes, Paris, Frankreich"
+
+#: includes/pro/templates.php:216
+msgid "Playback of videos hosted on Dailymotion."
+msgstr "Wiedergabe von Videos, die auf Dailymotion gehostet sind."
+
+#: includes/pro/templates.php:218
+msgid "Player ID"
+msgstr "Player-Kennung"
+
+#: includes/pro/templates.php:227
+msgid "Live stream and video embeds (iframe)"
+msgstr "Live-Stream- und Video-Einbettungen (iframe)"
+
+#: includes/pro/templates.php:230
+msgid "Playback of Twitch streams and videos."
+msgstr "Wiedergabe von Twitch-Streams und -Videos."
+
+#: includes/pro/templates.php:232
+msgid "Region detection"
+msgstr "Region-Erkennung"
+
+#: includes/pro/templates.php:241
+msgid "Music and podcast embeds (iframe)"
+msgstr "Musik- und Podcast-Einbettungen (iframe)"
+
+#: includes/pro/templates.php:242
+msgid "Apple Distribution International Ltd., Hollyhill Industrial Estate, Cork, Ireland"
+msgstr "Apple Distribution International Ltd., Hollyhill Industrial Estate, Cork, Irland"
+
+#: includes/pro/templates.php:244
+msgid "Playback of music and podcasts from Apple Music / Apple Podcasts."
+msgstr "Wiedergabe von Musik und Podcasts aus Apple Music / Apple Podcasts."
+
+#: includes/pro/templates.php:254
+msgid "Deezer SA, 12 rue d’Athènes, Paris, France"
+msgstr "Deezer SA, 12 rue d’Athènes, Paris, Frankreich"
+
+#: includes/pro/templates.php:256
+msgid "Playback of music from Deezer."
+msgstr "Wiedergabe von Musik aus Deezer."
+
+#: includes/pro/templates.php:258
+msgid "~2 months"
+msgstr "~2 Monate"
+
+#: includes/pro/templates.php:267
+msgid "Embedded publications/magazines (iframe)"
+msgstr "Eingebettete Publikationen/Magazine (iframe)"
+
+#: includes/pro/templates.php:270
+msgid "Display of embedded digital publications."
+msgstr "Anzeige eingebetteter digitaler Publikationen."
+
+#: includes/pro/templates.php:272
+msgid "Usage tracking in the reader"
+msgstr "Nutzungs-Tracking im Reader"
+
+#: includes/pro/templates.php:281
+msgid "3D tours (iframe)"
+msgstr "3D-Rundgänge (iframe)"
+
+#: includes/pro/templates.php:284
+msgid "Display of interactive 3D room models."
+msgstr "Anzeige interaktiver 3D-Raum-Modelle."
+
+#: includes/pro/templates.php:286
+msgid "Viewer state"
+msgstr "Viewer-Zustand"
+
+#: includes/pro/templates.php:298
+msgid "Embedded forms and surveys."
+msgstr "Eingebettete Formulare und Umfragen."
+
+#: includes/pro/templates.php:299
+msgid "TYPEFORM S.L., Carrer Bac de Roda 163, Barcelona, Spain"
+msgstr "TYPEFORM S.L., Carrer Bac de Roda 163, Barcelona, Spanien"
+
+#: includes/pro/templates.php:301
+msgid "Display and processing of form responses."
+msgstr "Anzeige und Verarbeitung von Formular-Antworten."
+
+#: includes/pro/templates.php:303
+msgid "Form session"
+msgstr "Formular-Sitzung"
+
+#: includes/pro/templates.php:312
+msgid "Appointment booking widget."
+msgstr "Terminbuchungs-Widget."
+
+#: includes/pro/templates.php:315
+msgid "Display and booking of appointments."
+msgstr "Anzeige und Buchung von Terminen."
+
+#: includes/pro/templates.php:317
+msgid "21 days"
+msgstr "21 Tage"
+
+#: includes/pro/templates.php:317
+msgid "Booking session"
+msgstr "Buchungs-Sitzung"
+
+#: includes/pro/templates.php:326
+#: includes/pro/templates.php:356
+msgid "Live chat widget."
+msgstr "Live-Chat-Widget."
+
+#: includes/pro/templates.php:327
+msgid "Intercom R&D Unlimited Company, 2 Harbourmaster Place, Dublin, Ireland"
+msgstr "Intercom R&D Unlimited Company, 2 Harbourmaster Place, Dublin, Irland"
+
+#: includes/pro/templates.php:329
+msgid "Live chat and customer communication on the website."
+msgstr "Live-Chat und Kundenkommunikation auf der Website."
+
+#: includes/pro/templates.php:331
+msgid "~9 months"
+msgstr "~9 Monate"
+
+#: includes/pro/templates.php:332
+#: includes/pro/templates.php:347
+msgid "7 days"
+msgstr "7 Tage"
+
+#: includes/pro/templates.php:332
+msgid "Chat session"
+msgstr "Chat-Sitzung"
+
+#: includes/pro/templates.php:341
+msgid "Live chat widget (Zopim)."
+msgstr "Live-Chat-Widget (Zopim)."
+
+#: includes/pro/templates.php:344
+msgid "Live chat and customer support on the website."
+msgstr "Live-Chat und Kunden-Support auf der Website."
+
+#: includes/pro/templates.php:347
+msgid "Load balancer routing"
+msgstr "Load-Balancer-Routing"
+
+#: includes/pro/templates.php:359
+msgid "Live chat and chatbots on the website."
+msgstr "Live-Chat und Chatbots auf der Website."
+
+#: includes/pro/templates.php:361
+msgid "persistent"
+msgstr "persistent"
+
+#: includes/pro/templates.php:361
+msgid "Chat state"
+msgstr "Chat-Zustand"
+
+#: includes/pro/templates.php:373
+msgid "Forms, chat and tracking script."
+msgstr "Formulare, Chat und Tracking-Script."
+
+#: includes/pro/templates.php:374
+msgid "HubSpot Ireland Limited, 30 North Wall Quay, Dublin 1, Ireland"
+msgstr "HubSpot Ireland Limited, 30 North Wall Quay, Dublin 1, Irland"
+
+#: includes/pro/templates.php:376
+msgid "Forms, live chat and marketing analytics."
+msgstr "Formulare, Live-Chat und Marketing-Analytics."
+
+#: includes/pro/templates.php:379
+msgid "Session/visit tracking"
+msgstr "Sitzungs-/Besuchs-Tracking"
+
+#: includes/pro/templates.php:380
+msgid "Session tracking"
+msgstr "Sitzungs-Tracking"
+
+#: includes/pro/templates.php:389
+msgid "Newsletter forms and pop-ups."
+msgstr "Newsletter-Formulare und Pop-ups."
+
+#: includes/pro/templates.php:392
+msgid "Newsletter sign-up and email marketing."
+msgstr "Newsletter-Anmeldung und E-Mail-Marketing."
+
+#: includes/pro/templates.php:394
+msgid "Form tracking"
+msgstr "Formular-Tracking"
+
+#: includes/pro/templates.php:403
+msgid "Newsletter forms and marketing tracking."
+msgstr "Newsletter-Formulare und Marketing-Tracking."
+
+#: includes/pro/templates.php:404
+msgid "Brevo, 7 rue de Madrid, Paris, France"
+msgstr "Brevo, 7 rue de Madrid, Paris, Frankreich"
+
+#: includes/pro/templates.php:406
+msgid "Newsletter sign-up and marketing automation."
+msgstr "Newsletter-Anmeldung und Marketing-Automation."
+
+#: includes/pro/templates.php:417
+msgid "Email marketing tracking and forms."
+msgstr "E-Mail-Marketing-Tracking und Formulare."
+
+#: includes/pro/templates.php:420
+msgid "Email marketing, forms and user behavior tracking."
+msgstr "E-Mail-Marketing, Formulare und Nutzerverhalten-Tracking."
+
+#: includes/pro/templates.php:431
+msgid "Site tracking and forms."
+msgstr "Site-Tracking und Formulare."
+
+#: includes/pro/templates.php:434
+msgid "Marketing automation and website tracking."
+msgstr "Marketing-Automation und Website-Tracking."
+
+#: includes/pro/templates.php:436
+msgid "~1 month"
+msgstr "~1 Monat"
+
+#: includes/pro/templates.php:436
+msgid "Tracking status"
+msgstr "Tracking-Status"
+
+#: includes/pro/templates.php:448
+msgid "Comment system. Tracks readers heavily, hence Marketing."
+msgstr "Kommentar-System — trackt Leser stark, daher Marketing."
+
+#: includes/pro/templates.php:451
+msgid "Comment function below posts."
+msgstr "Kommentar-Funktion unter Beiträgen."
+
+#: includes/pro/templates.php:462
+msgid "Externally loaded fonts (Typekit). Better: host fonts locally."
+msgstr "Extern geladene Schriften (Typekit). Besser: Fonts lokal hosten."
+
+#: includes/pro/templates.php:463
+msgid "Adobe Systems Software Ireland Ltd., 4-6 Riverwalk, Citywest Business Campus, Dublin, Ireland"
+msgstr "Adobe Systems Software Ireland Ltd., 4-6 Riverwalk, Citywest Business Campus, Dublin, Irland"
+
+#: includes/pro/templates.php:465
+msgid "Web fonts loaded from Adobe servers when a page is opened (IP transfer)."
+msgstr "Webschriften, die beim Seitenaufruf von Adobe-Servern geladen werden (IP-Übertragung)."
+
+#: includes/pro/templates.php:474
+msgid "reCAPTCHA alternative without tracking cookies. Caution: when blocked, it cannot protect forms."
+msgstr "reCAPTCHA-Alternative ohne Tracking-Cookies. Achtung: blockiert kann es Formulare schützen."
+
+#: includes/pro/templates.php:477
+msgid "Spam protection for forms (bot detection without tracking)."
+msgstr "Spam-Schutz für Formulare (Bot-Erkennung ohne Tracking)."
+
+#: includes/pro/templates.php:486
+msgid "Caution: blocked PayPal buttons can prevent checkout."
+msgstr "Achtung: blockierte PayPal-Buttons können den Checkout verhindern."
+
+#: includes/pro/templates.php:487
+msgid "PayPal (Europe) S.à r.l. et Cie, 22-24 Boulevard Royal, Luxembourg"
+msgstr "PayPal (Europe) S.à r.l. et Cie, 22-24 Boulevard Royal, Luxemburg"
+
+#: includes/pro/templates.php:489
+msgid "Payment processing via PayPal buttons."
+msgstr "Zahlungsabwicklung über PayPal-Buttons."
+
+#: includes/pro/templates.php:491
+msgid "3 days"
+msgstr "3 Tage"
+
+#: includes/pro/templates.php:491
+#: includes/pro/templates.php:505
+msgid "Fraud prevention"
+msgstr "Betrugsprävention"
+
+#: includes/pro/templates.php:500
+msgid "Caution: blocking stripe.js can prevent checkout."
+msgstr "Achtung: blockiertes stripe.js kann den Checkout verhindern."
+
+#: includes/pro/templates.php:501
+msgid "Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, Ireland"
+msgstr "Stripe Payments Europe Ltd., 1 Grand Canal Street Lower, Dublin, Irland"
+
+#: includes/pro/templates.php:503
+msgid "Payment processing and fraud prevention."
+msgstr "Zahlungsabwicklung und Betrugsprävention."
+
+#: includes/pro/templates.php:506
+msgid "Fraud prevention (session)"
+msgstr "Betrugsprävention (Sitzung)"
+
+#. translators: %d: number of adopted templates
+#: includes/pro/templates.php:538
+#, php-format
+msgid "%d template added as a service and enabled."
+msgid_plural "%d templates added as services and enabled."
+msgstr[0] "%d Template als Dienst übernommen und aktiviert."
+msgstr[1] "%d Templates als Dienste übernommen und aktiviert."
+
+#: includes/pro/templates.php:539
+msgid "Nothing added. No templates were selected."
+msgstr "Nichts übernommen — keine Templates ausgewählt."
+
+#: includes/pro/templates.php:546
+msgid "Service templates"
+msgstr "Service-Templates"
+
+#: includes/pro/templates.php:547
+#, php-format
+msgid "%1$d available (%2$d in total; added ones are hidden)"
+msgstr "%1$d verfügbar (insgesamt %2$d; übernommene werden ausgeblendet)"
+
+#: includes/pro/templates.php:550
+msgid "Pre-filled declarations with provider, purpose, privacy link and cookie list. Added templates appear as custom services in the table above, where you can adjust or delete them."
+msgstr "Vorbefüllte Deklarationen mit Anbieter, Zweck, Privacy-Link und Cookie-Liste. Übernommene Templates landen als eigene Dienste in der Tabelle oben — dort kannst du sie anpassen oder wieder löschen."
+
+#: includes/pro/templates.php:583
+msgid "Add selected templates"
+msgstr "Markierte Templates übernehmen"
+
+#: includes/pro/templates.php:586
+msgid "All templates have already been added as services."
+msgstr "Alle Templates sind bereits als Dienste angelegt."
+
+#: includes/scanner.php:201
+msgid "Front end (home page)"
+msgstr "Front-End (Startseite)"
