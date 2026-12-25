@@ -112,6 +112,7 @@ function skit_consent_inline_host( $body ) {
  * service with a matching signature wins. Returns array(id, service)|null.
  */
 function skit_consent_match_inline_service( $body ) {
+    $body = str_replace( '\\/', '/', $body ); // JSON-escaped URLs
     if ( '' === trim( $body ) ) {
         return null;
     }
@@ -151,6 +152,11 @@ function skit_consent_rewrite_inline_script( $tag, $attrs, $body ) {
     if ( '' !== $type && ! in_array( $type, array( 'text/javascript', 'application/javascript' ), true ) ) {
         return $tag;
     }
+    // The plugin's own GTM/GA4 loader (ID fields) runs in Consent Mode
+    // "advanced" by design — see skit_consent_output_gtm_head().
+    if ( isset( $attrs['data-dkc-own'] ) ) {
+        return $tag;
+    }
     $match = skit_consent_match_inline_service( $body );
     if ( ! $match ) {
         return $tag;
@@ -187,6 +193,28 @@ function skit_consent_rewrite_scripts( $html ) {
             return '<script type="text/plain" data-dkc-src="' . esc_url( $attrs['src'] ) . '"'
                 . ' data-dkc-category="' . esc_attr( $svc['category'] ) . '"'
                 . ' data-dkc-service="' . esc_attr( $id ) . '"' . $rest . '></script>';
+        },
+        $html
+    );
+}
+
+/**
+ * Drop tracking pixels (<noscript><img>, e.g. facebook.com/tr) of enabled
+ * services. Visitors without JavaScript cannot consent, and with
+ * JavaScript the browser never loads them, so nothing has to be restored.
+ */
+function skit_consent_rewrite_noscript_pixels( $html ) {
+    return preg_replace_callback(
+        '#<noscript\b[^>]*>.*?</noscript>#is',
+        function ( $m ) {
+            return preg_replace_callback(
+                '#<img\b([^>]*)>#i',
+                function ( $img ) {
+                    $attrs = skit_consent_parse_attrs( $img[1] );
+                    return ! empty( $attrs['src'] ) && skit_consent_match_service( $attrs['src'], 'script' ) ? '' : $img[0];
+                },
+                $m[0]
+            );
         },
         $html
     );
@@ -342,6 +370,7 @@ function skit_consent_buffer_rewrite( $html ) {
         return $html;
     }
     $out = skit_consent_rewrite_scripts( $html );
+    $out = skit_consent_rewrite_noscript_pixels( $out );
     $out = skit_consent_rewrite_iframes( $out );
     $out = skit_consent_rewrite_divi_maps( $out );
     $out = skit_consent_rewrite_links( $out );

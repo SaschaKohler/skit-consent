@@ -117,6 +117,10 @@ function skit_consent_service_registry() {
             'label'    => 'Meta (Facebook / Instagram)',
             'category' => 'marketing',
             'pattern'  => '(connect\.facebook\.net|facebook\.com|instagram\.com|cdninstagram\.com)',
+            // The Meta Pixel base code is an inline snippet that injects
+            // fbevents.js; separate event snippets start with fbq( … ).
+            // Scripts that merely call fbq() somewhere stay untouched.
+            'inline'   => '(connect\.facebook\.net/[^"\'\s]*fbevents\.js|\bfbq\s*\(\s*["\']init["\']|^\s*fbq\s*\()',
             'types'    => array( 'script', 'iframe' ),
             'default'  => 0,
             'hint'     => __( 'Pixel, widgets and embedded posts', 'skit-consent' ),
@@ -205,6 +209,8 @@ function skit_consent_service_registry() {
             'label'    => 'Google Tag Manager',
             'category' => 'marketing',
             'pattern'  => '(googletagmanager\.com)',
+            // Standard container snippet (injects gtm.js itself).
+            'inline'   => '(googletagmanager\.com/gtm\.js)',
             'types'    => array( 'script', 'iframe' ),
             'default'  => 0,
             'hint'     => __( 'Tag container that can load any script (analytics, ads, pixels). Adjust the category if needed.', 'skit-consent' ),

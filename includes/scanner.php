@@ -118,7 +118,8 @@ function skit_consent_scan_inline_hits( $blob ) {
     $own  = strtolower( (string) wp_parse_url( home_url(), PHP_URL_HOST ) );
     $hits = array();
     foreach ( $m as $tag ) {
-        if ( preg_match( '~\bsrc\s*=~i', $tag[1] ) ) {
+        // src scripts are matched by URL; the plugin's own GTM/GA4 loader is no finding.
+        if ( preg_match( '~\bsrc\s*=|\bdata-dkc-own\b~i', $tag[1] ) ) {
             continue;
         }
         // Only classic JS — skip JSON-LD, templates, modules.

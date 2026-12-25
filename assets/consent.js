@@ -126,7 +126,7 @@
     var src = raw || {};
     return {
       necessary: toBool(src.necessary, true),
-      functional: toBool(src.functional, true),
+      functional: toBool(src.functional, false), // opt-in: never pre-selected
       analytics: toBool(src.analytics, false),
       marketing: toBool(src.marketing, false)
     };

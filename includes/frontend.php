@@ -160,7 +160,7 @@ function skit_consent_output_gtm_head() {
     if ( ! $gtm ) return;
     ?>
     <!-- Google Tag Manager (deferred to window.load) -->
-    <script>
+    <script data-dkc-own>
       window.addEventListener('load', function(){
         (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
         new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -194,7 +194,7 @@ function skit_consent_output_ga4() {
     if ( ! $ga4 ) return;
     ?>
     <!-- Google Analytics 4 (deferred to window.load) -->
-    <script>
+    <script data-dkc-own>
       window.addEventListener('load', function(){
         var s = document.createElement('script');
         s.async = true;
@@ -273,7 +273,7 @@ function skit_consent_render_banner() {
 
     $all_categories = array(
         'necessary'  => array( 'label' => $opts['lbl_necessary'],  'desc' => $opts['desc_necessary'],  'checked' => true,  'disabled' => true ),
-        'functional' => array( 'label' => $opts['lbl_functional'], 'desc' => $opts['desc_functional'], 'checked' => true,  'disabled' => false ),
+        'functional' => array( 'label' => $opts['lbl_functional'], 'desc' => $opts['desc_functional'], 'checked' => false, 'disabled' => false ),
         'analytics'  => array( 'label' => $opts['lbl_analytics'],  'desc' => $opts['desc_analytics'],  'checked' => false, 'disabled' => false ),
         'marketing'  => array( 'label' => $opts['lbl_marketing'],  'desc' => $opts['desc_marketing'],  'checked' => false, 'disabled' => false ),
     );

@@ -4,7 +4,7 @@ Tags: cookie consent, gdpr, cookie banner, consent mode, dsgvo
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.9.1
+Stable tag: 1.9.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -58,6 +58,14 @@ The free version covers everything you need to collect consent. [Skit Consent Pr
 
 No. The free version works without either, and there is no page view limit.
 
+= Is the free version enough as a consent manager? =
+
+Yes. It asks, blocks, logs and lets visitors change their choice. Pro only takes over ongoing work such as the weekly scan. The exception: ads through AdSense, Ad Manager or AdMob need a Google-certified CMP, which neither edition is.
+
+= Does Google load before consent? =
+
+If you enter a GTM or GA4 ID in the settings, the Google tag loads with everything “denied” (Consent Mode “advanced”). To contact Google only after consent, leave the fields empty, keep your own Google code and enable the “Google Analytics” or “Google Tag Manager” service.
+
 = Does it work with caching plugins? =
 
 Yes. The server always delivers the blocked version, and the visitor’s browser unlocks content after consent.
@@ -71,6 +79,12 @@ No plugin can guarantee that. Skit Consent handles the technical part: asking, b
 Enable the “Google Maps” service. Since 1.9.0 this covers iframes, scripts that load the Maps API and Divi’s map modules.
 
 == Changelog ==
+
+= 1.9.2 =
+* Fixed: the “Functional” category is no longer pre-selected. Visitors who open “Customize” and save now allow only what they switched on themselves
+* Fixed: “Always allow YouTube” allows only this service, not all services of the category
+* Fixed: the standard codes of Meta Pixel and Google Tag Manager are blocked as well when the service is enabled, and the scanner finds them
+* Recommended: raise the consent version by 1 after the update so that visitors decide again
 
 = 1.9.1 =
 * Changed: safer output of the colour settings and other code cleanup for wordpress.org. Nothing changes on your website

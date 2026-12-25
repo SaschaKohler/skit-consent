@@ -3,7 +3,7 @@
  * Plugin Name: Skit Consent – Cookie Banner & Content Blocker
  * Plugin URI: https://github.com/SaschaKohler/skit-consent
  * Description: GDPR consent plugin: cookie banner, Google Consent Mode v2, script and iframe blocker with placeholders, consent log. Works with any theme, accessible, no external services.
- * Version: 1.9.1
+ * Version: 1.9.2
  * Author: Sascha Kohler
  * License: GPLv2 or later
  * Text Domain: skit-consent
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'SKIT_CONSENT_VERSION' ) ) {
-    define( 'SKIT_CONSENT_VERSION', '1.9.1' );
+    define( 'SKIT_CONSENT_VERSION', '1.9.2' );
 }
 if ( ! defined( 'SKIT_CONSENT_DB_VERSION' ) ) {
     define( 'SKIT_CONSENT_DB_VERSION', '3' );
